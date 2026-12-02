@@ -2,6 +2,10 @@
 
 What changed in doc2md-lite, newest first.
 
+## 1.2.3 - 2026-12-02
+
+- MCP Registry listing: plainer description, an icon, and links to the hosted paid version ([Apify](https://apify.com/tidybytetools/doc-to-markdown?ref=mcp-registry)). No code changes.
+
 ## 1.2.2 - 2026-11-09
 
 - Shorten the GitHub Action description to under 125 characters so the Action can be listed on the GitHub Marketplace.

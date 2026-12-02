@@ -2,19 +2,28 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.tidybytetools/doc2md-lite",
   "title": "doc2md-lite",
-  "description": "Turn local text PDFs and HTML files into clean Markdown, tables kept. Runs on your computer.",
+  "description": "Free: turn local PDFs and HTML into clean Markdown, tables kept. Hosted version on Apify.",
   "repository": {
     "url": "https://github.com/tidybytetools/doc2md-lite",
     "source": "github"
   },
   "websiteUrl": "https://tidybytetools.github.io/tools/doc2md/",
-  "version": "1.2.2",
+  "version": "1.2.3",
+  "icons": [
+    {
+      "src": "https://tidybytetools.github.io/assets/img/mark-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
   "packages": [
     {
       "registryType": "pypi",
       "registryBaseUrl": "https://pypi.org",
       "identifier": "doc2md-lite",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "runtimeHint": "uvx",
       "transport": {
         "type": "stdio"
@@ -27,5 +36,19 @@
         }
       ]
     }
-  ]
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "publisher": "Tidy Byte Tools",
+      "pricing": "free",
+      "paidVersions": [
+        {
+          "platform": "Apify",
+          "name": "Doc to Markdown (pay per use, scanned PDFs and more formats)",
+          "url": "https://apify.com/tidybytetools/doc-to-markdown?ref=mcp-registry"
+        }
+      ],
+      "catalog": "https://tidybytetools.github.io/tools.json"
+    }
+  }
 }
