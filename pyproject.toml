@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "doc2md-lite"
-version = "1.2.3"
+version = "1.2.4"
 description = "Turn a text PDF or HTML file into clean Markdown, with tables kept as Markdown tables. Runs locally. CLI and MCP server."
 readme = "README.md"
 license = "MIT"
@@ -34,8 +34,8 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://tidybytetools.github.io/tools/doc2md/"
-Documentation = "https://tidybytetools.github.io/tools/doc2md/"
+Homepage = "https://tidybytetools.com/tools/doc2md/"
+Documentation = "https://tidybytetools.com/tools/doc2md/"
 Source = "https://github.com/tidybytetools/doc2md-lite"
 Issues = "https://github.com/tidybytetools/doc2md-lite/issues"
 Changelog = "https://github.com/tidybytetools/doc2md-lite/blob/main/CHANGELOG.md"

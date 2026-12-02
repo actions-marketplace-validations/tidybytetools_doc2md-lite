@@ -68,6 +68,7 @@ Also searched as: ES: convertir PDF a Markdown / PT: converter PDF para Markdown
 - **[Pro version on Gumroad](https://tidybyte.gumroad.com/l/frlkv)** — Word files, folders, RAG chunks, page ranges
 
 <!-- mcp-name: io.github.tidybytetools/doc2md-lite -->
+<!-- mcp-name: com.tidybytetools/doc2md-lite -->
 
 ## Install
 
