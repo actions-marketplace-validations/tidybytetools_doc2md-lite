@@ -19,6 +19,8 @@
 
 A tool that turns a text PDF or a saved web page (.html) into clean Markdown. Tables stay real Markdown tables.
 
+Need it in the cloud with no install? The pay-per-use version is on [Apify](https://apify.com/tidybytetools/doc-to-markdown?ref=readme).
+
 ## Example
 
 From a saved help page (`returns-help.html` in the tests folder), an actual run wrote this Markdown:
@@ -62,7 +64,7 @@ Also searched as: ES: convertir PDF a Markdown / PT: converter PDF para Markdown
 ## Links
 
 - **[Website](https://tidybytetools.github.io/tools/doc2md/)** — product page with prices and options
-- **[Apify (no-install cloud version)](https://apify.com/tidybytetools/doc-to-markdown)** — pay only for what you use
+- **[Apify (no-install cloud version)](https://apify.com/tidybytetools/doc-to-markdown?ref=readme)** — pay only for what you use
 - **[Pro version on Gumroad](https://tidybyte.gumroad.com/l/frlkv)** — Word files, folders, RAG chunks, page ranges
 
 <!-- mcp-name: io.github.tidybytetools/doc2md-lite -->
