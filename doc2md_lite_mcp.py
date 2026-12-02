@@ -5,6 +5,8 @@ Run:  uvx --from git+https://github.com/tidybytetools/doc2md-lite doc2md-lite-mc
 import os
 from mcp.server.fastmcp import FastMCP
 from mcp.types import ToolAnnotations
+from typing import Annotated
+from pydantic import Field
 import doc2md_lite as lite
 
 mcp = FastMCP("doc2md-lite")
@@ -20,7 +22,11 @@ mcp = FastMCP("doc2md-lite")
         openWorldHint=False,     # local files only, no network
     ),
 )
-def convert_to_markdown(path: str, tables: str = "lines", output_path: str = "") -> str:
+def convert_to_markdown(
+    path: Annotated[str, Field(description="Full path to a .pdf or .html file on this computer.")],
+    tables: Annotated[str, Field(description="How to find tables in a PDF: \"lines\" (default) finds tables with border lines, \"text\" also tries tables lined up by spaces, \"off\" gives plain text.")] = "lines",
+    output_path: Annotated[str, Field(description="Optional. If set, the Markdown is saved to this path and the path is returned, and an existing file there is replaced. Leave empty to write nothing and get the Markdown back as text.")] = "",
+) -> str:
     """Turn a local text PDF or saved HTML file into clean Markdown.
 
     Use this when you want to read, quote, summarize or index a document as text,

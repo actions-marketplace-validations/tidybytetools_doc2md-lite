@@ -8,7 +8,7 @@
     "source": "github"
   },
   "websiteUrl": "https://tidybytetools.com/tools/doc2md/",
-  "version": "1.2.4",
+  "version": "1.2.5",
   "icons": [
     {
       "src": "https://tidybytetools.com/assets/img/mark-512.png",
@@ -23,7 +23,7 @@
       "registryType": "pypi",
       "registryBaseUrl": "https://pypi.org",
       "identifier": "doc2md-lite",
-      "version": "1.2.4",
+      "version": "1.2.5",
       "runtimeHint": "uvx",
       "transport": {
         "type": "stdio"
