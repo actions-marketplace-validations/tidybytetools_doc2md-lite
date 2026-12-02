@@ -63,7 +63,7 @@ Also searched as: ES: convertir PDF a Markdown / PT: converter PDF para Markdown
 
 ## Links
 
-- **[Website](https://tidybytetools.github.io/tools/doc2md/)** — product page with prices and options
+- **[Website](https://tidybytetools.com/tools/doc2md/)** — product page with prices and options
 - **[Apify (no-install cloud version)](https://apify.com/tidybytetools/doc-to-markdown?ref=readme)** — pay only for what you use
 - **[Pro version on Gumroad](https://tidybyte.gumroad.com/l/frlkv)** — Word files, folders, RAG chunks, page ranges
 
