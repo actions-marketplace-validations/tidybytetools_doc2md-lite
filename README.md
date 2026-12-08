@@ -61,7 +61,7 @@ Scanned pages are skipped. This free tool does not read Word files and does not 
 
 ![A terminal run of doc2md-lite turning a saved help page into Markdown](docs/demo.gif)
 
-Need Word files, chunks for AI search (RAG), whole folders or page ranges? The paid version does that: **[doc2md on Gumroad](https://tidybyte.gumroad.com/l/frlkv)**
+Need Word files, chunks for AI search (RAG), whole folders or page ranges? The paid version does that: **[doc2md on Gumroad](https://tidybyte.gumroad.com/l/frlkv?utm_source=github&utm_medium=readme&utm_campaign=doc2md-lite)**
 
 Runs on your own computer, so your files are never uploaded anywhere. MIT license. Python 3.10 or newer, on Windows, Mac and Linux.
 
@@ -69,9 +69,9 @@ Also searched as: ES: convertir PDF a Markdown / PT: converter PDF para Markdown
 
 ## Links
 
-- **[Website](https://tidybytetools.com/tools/doc2md/)** — product page with prices and options
+- **[Website](https://tidybytetools.com/tools/doc2md/?utm_source=github&utm_medium=readme&utm_campaign=doc2md-lite)** — product page with prices and options
 - **[Apify (no-install cloud version)](https://apify.com/tidybytetools/doc-to-markdown?ref=readme)** — pay only for what you use
-- **[Pro version on Gumroad](https://tidybyte.gumroad.com/l/frlkv)** — Word files, folders, RAG chunks, page ranges
+- **[Pro version on Gumroad](https://tidybyte.gumroad.com/l/frlkv?utm_source=github&utm_medium=readme&utm_campaign=doc2md-lite)** — Word files, folders, RAG chunks, page ranges
 
 <!-- mcp-name: io.github.tidybytetools/doc2md-lite -->
 <!-- mcp-name: com.tidybytetools/doc2md-lite -->
@@ -138,7 +138,7 @@ When you run it in a terminal it ends with one short line about the paid version
 
 ## Lite vs paid
 
-| | lite (free) | [doc2md](https://tidybyte.gumroad.com/l/frlkv) |
+| | lite (free) | [doc2md](https://tidybyte.gumroad.com/l/frlkv?utm_source=github&utm_medium=readme&utm_campaign=doc2md-lite) |
 |---|---|---|
 | Text PDF and HTML to Markdown | yes | yes |
 | Tables kept as Markdown tables | yes | yes |
