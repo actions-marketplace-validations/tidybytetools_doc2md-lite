@@ -9,6 +9,9 @@
 
 # doc2md-lite
 
+**Install in Claude Code:** `claude mcp add doc2md-lite -- uvx doc2md-lite mcp`  
+**Use it when you ask:** "Turn this PDF or saved web page into Markdown."
+
 [![Tests](https://github.com/tidybytetools/doc2md-lite/actions/workflows/tests.yml/badge.svg)](https://github.com/tidybytetools/doc2md-lite/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/tidybytetools/doc2md-lite/blob/main/LICENSE)
 [![Version](https://img.shields.io/github/v/release/tidybytetools/doc2md-lite?label=version)](https://github.com/tidybytetools/doc2md-lite/releases)
