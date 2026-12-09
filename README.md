@@ -21,6 +21,8 @@
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/tidybytetools/doc2md-lite/badge)](https://scorecard.dev/viewer/?uri=github.com/tidybytetools/doc2md-lite)
 [![Glama](https://glama.ai/mcp/servers/tidybytetools/doc2md-lite/badges/score.svg)](https://glama.ai/mcp/servers/tidybytetools/doc2md-lite)
 
+🌐 [English](README.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
+
 **Free. No API key. Runs on your own computer, so your files stay with you.**
 
 A tool that turns a text PDF or a saved web page (.html) into clean Markdown. Tables stay real Markdown tables.
