@@ -9,6 +9,11 @@
 
 # doc2md-lite
 
+<!-- tbt-top-cta -->
+[![Run it hosted, no install](https://img.shields.io/badge/Run%20it%20hosted-no%20install-0b7285?style=for-the-badge)](https://apify.com/tidybytetools/doc-to-markdown?ref=readme_top_button)
+
+**One-line install:** `pipx install doc2md-lite` (or `pip install doc2md-lite`). Hosted runs are pay per use on Apify. Apify's free plan includes monthly credit, enough to try it.
+
 **Install in Claude Code:** `claude mcp add doc2md-lite -- uvx doc2md-lite mcp`  
 **Use it when you ask:** "Turn this PDF or saved web page into Markdown."
 
