@@ -14,7 +14,7 @@ requires-python = ">=3.10"
 dependencies = [
   "pdfplumber>=0.10",
   "beautifulsoup4>=4.12",
-  "mcp>=1.10,<2",
+  "mcp>=1.10,<3",
 ]
 keywords = ["pdf", "html", "markdown", "pdf-to-markdown", "html-to-markdown", "llm", "rag", "cli", "mcp", "mcp-server"]
 classifiers = [
