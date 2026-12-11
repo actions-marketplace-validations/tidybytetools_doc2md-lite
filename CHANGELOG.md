@@ -2,6 +2,18 @@
 
 What changed in doc2md-lite, newest first.
 
+## 1.2.5 - 2026-12-02
+
+- Every argument of the MCP tools now has a plain description, so AI helpers know what to send. No other changes.
+
+## 1.2.4 - 2026-12-02
+
+- Links now point to tidybytetools.com. The package is also listed in the MCP Registry as `com.tidybytetools/doc2md-lite`, under our own domain. No code changes.
+
+## 1.2.3 - 2026-12-02
+
+- MCP Registry listing: plainer description, an icon, and links to the hosted paid version ([Apify](https://apify.com/tidybytetools/doc-to-markdown?ref=mcp-registry)). No code changes.
+
 ## 1.2.2 - 2026-11-09
 
 - Shorten the GitHub Action description to under 125 characters so the Action can be listed on the GitHub Marketplace.

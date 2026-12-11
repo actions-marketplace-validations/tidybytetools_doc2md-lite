@@ -9,15 +9,30 @@
 
 # doc2md-lite
 
+<!-- tbt-top-cta -->
+[![Run it hosted, no install](https://img.shields.io/badge/Run%20it%20hosted-no%20install-0b7285?style=for-the-badge)](https://apify.com/tidybytetools/doc-to-markdown?ref=readme_top_button)
+
+**One-line install:** `pipx install doc2md-lite` (or `pip install doc2md-lite`). Hosted runs are pay per use on Apify. Apify's free plan includes monthly credit, enough to try it.
+
+**Install in Claude Code:** `claude mcp add doc2md-lite -- uvx doc2md-lite mcp`  
+**Use it when you ask:** "Turn this PDF or saved web page into Markdown."
+
 [![Tests](https://github.com/tidybytetools/doc2md-lite/actions/workflows/tests.yml/badge.svg)](https://github.com/tidybytetools/doc2md-lite/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/tidybytetools/doc2md-lite/blob/main/LICENSE)
 [![Version](https://img.shields.io/github/v/release/tidybytetools/doc2md-lite?label=version)](https://github.com/tidybytetools/doc2md-lite/releases)
-[![Apify](https://apify.com/actor-badge?actor=tidybytetools/doc-to-markdown)](https://apify.com/tidybytetools/doc-to-markdown)
+[![Apify](https://apify.com/actor-badge?actor=tidybytetools/doc-to-markdown)](https://apify.com/tidybytetools/doc-to-markdown?ref=readme)
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/tidybytetools/doc2md-lite)
+[![PyPI](https://img.shields.io/pypi/v/doc2md-lite)](https://pypi.org/project/doc2md-lite/)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/tidybytetools/doc2md-lite/badge)](https://scorecard.dev/viewer/?uri=github.com/tidybytetools/doc2md-lite)
+[![Glama](https://glama.ai/mcp/servers/tidybytetools/doc2md-lite/badges/score.svg)](https://glama.ai/mcp/servers/tidybytetools/doc2md-lite)
+
+🌐 [English](README.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md)
 
 **Free. No API key. Runs on your own computer, so your files stay with you.**
 
 A tool that turns a text PDF or a saved web page (.html) into clean Markdown. Tables stay real Markdown tables.
+
+Need it in the cloud with no install? The pay-per-use version is on [Apify](https://apify.com/tidybytetools/doc-to-markdown?ref=readme).
 
 ## Example
 
@@ -53,7 +68,7 @@ Scanned pages are skipped. This free tool does not read Word files and does not 
 
 ![A terminal run of doc2md-lite turning a saved help page into Markdown](docs/demo.gif)
 
-Need Word files, chunks for AI search (RAG), whole folders or page ranges? The paid version does that: **[doc2md on Gumroad](https://tidybyte.gumroad.com/l/frlkv)**
+Need Word files, chunks for AI search (RAG), whole folders or page ranges? The paid version does that: **[doc2md on Gumroad](https://tidybyte.gumroad.com/l/frlkv?utm_source=github&utm_medium=readme&utm_campaign=doc2md-lite)**
 
 Runs on your own computer, so your files are never uploaded anywhere. MIT license. Python 3.10 or newer, on Windows, Mac and Linux.
 
@@ -61,11 +76,12 @@ Also searched as: ES: convertir PDF a Markdown / PT: converter PDF para Markdown
 
 ## Links
 
-- **[Website](https://tidybytetools.github.io/tools/doc2md/)** — product page with prices and options
-- **[Apify (no-install cloud version)](https://apify.com/tidybytetools/doc-to-markdown)** — pay only for what you use
-- **[Pro version on Gumroad](https://tidybyte.gumroad.com/l/frlkv)** — Word files, folders, RAG chunks, page ranges
+- **[Website](https://tidybytetools.com/tools/doc2md/?utm_source=github&utm_medium=readme&utm_campaign=doc2md-lite)** — product page with prices and options
+- **[Apify (no-install cloud version)](https://apify.com/tidybytetools/doc-to-markdown?ref=readme)** — pay only for what you use
+- **[Pro version on Gumroad](https://tidybyte.gumroad.com/l/frlkv?utm_source=github&utm_medium=readme&utm_campaign=doc2md-lite)** — Word files, folders, RAG chunks, page ranges
 
 <!-- mcp-name: io.github.tidybytetools/doc2md-lite -->
+<!-- mcp-name: com.tidybytetools/doc2md-lite -->
 
 ## Install
 
@@ -129,7 +145,7 @@ When you run it in a terminal it ends with one short line about the paid version
 
 ## Lite vs paid
 
-| | lite (free) | [doc2md](https://tidybyte.gumroad.com/l/frlkv) |
+| | lite (free) | [doc2md](https://tidybyte.gumroad.com/l/frlkv?utm_source=github&utm_medium=readme&utm_campaign=doc2md-lite) |
 |---|---|---|
 | Text PDF and HTML to Markdown | yes | yes |
 | Tables kept as Markdown tables | yes | yes |
